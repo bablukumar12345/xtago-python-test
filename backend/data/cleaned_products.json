@@ -1,0 +1,434 @@
+[
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Latte 330Ml",
+    "original_name": "Starbucks Latte 330ml PMP £2.50",
+    "price": "2.50",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-latte"
+  },
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Cappuccino 220Ml",
+    "original_name": "Starbucks Cappuccino 220ml £2.15",
+    "price": "2.15",
+    "volume": "220ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-cappuccino"
+  },
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Mocha 330Ml",
+    "original_name": "Starbucks Mocha 330ml £2.60",
+    "price": "2.60",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-mocha"
+  },
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Doubleshot Espresso 200Ml",
+    "original_name": "Starbucks Doubleshot Espresso 200ml PMP £2.75",
+    "price": "2.75",
+    "volume": "200ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-doubleshot"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Coffee Latte 250Ml",
+    "original_name": "Costa Coffee Latte Can 250ml £1.99",
+    "price": "1.99",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-latte"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Coffee Cappuccino 250Ml",
+    "original_name": "Costa Coffee Cappuccino Can 250ml £1.99",
+    "price": "1.99",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-cappuccino"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Coffee Americano 250Ml",
+    "original_name": "Costa Coffee Americano Can 250ml £1.99",
+    "price": "1.99",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-americano"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Coffee Flat White 250Ml",
+    "original_name": "Costa Coffee Flat White Can 250ml £2.05",
+    "price": "2.05",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-flat-white"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Iced Latte 300Ml",
+    "original_name": "Nescafe Iced Latte Bottle 300ml PMP £2.25",
+    "price": "2.25",
+    "volume": "300ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-iced-latte"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Iced Cappuccino 300Ml",
+    "original_name": "Nescafe Iced Cappuccino Bottle 300ml £2.25",
+    "price": "2.25",
+    "volume": "300ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-iced-cappuccino"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Iced Mocha 300Ml",
+    "original_name": "Nescafe Iced Mocha Bottle 300ml £2.25",
+    "price": "2.25",
+    "volume": "300ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-iced-mocha"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Latte 250Ml",
+    "original_name": "Nescafe Latte Can 250ml £1.89",
+    "price": "1.89",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-latte"
+  },
+  {
+    "brand": "Illy",
+    "cleaned_name": "Illy Iced Coffee 250Ml",
+    "original_name": "Illy Iced Coffee Can 250ml £2.49",
+    "price": "2.49",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/illy-iced-coffee"
+  },
+  {
+    "brand": "Illy",
+    "cleaned_name": "Illy Cappuccino 250Ml",
+    "original_name": "Illy Cappuccino Can 250ml £2.49",
+    "price": "2.49",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/illy-cappuccino"
+  },
+  {
+    "brand": "Illy",
+    "cleaned_name": "Illy Latte Macchiato 250Ml",
+    "original_name": "Illy Latte Macchiato 250ml £2.49",
+    "price": "2.49",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/illy-latte-macchiato"
+  },
+  {
+    "brand": "Jimmy's",
+    "cleaned_name": "Jimmy'S Iced Coffee Original 275Ml",
+    "original_name": "Jimmy's Iced Coffee Original 275ml £1.85",
+    "price": "1.85",
+    "volume": "275ml",
+    "url": "https://www.wegetanystock.com/products/jimmys-original"
+  },
+  {
+    "brand": "Jimmy's",
+    "cleaned_name": "Jimmy'S Iced Coffee Mocha 275Ml",
+    "original_name": "Jimmy's Iced Coffee Mocha 275ml £1.85",
+    "price": "1.85",
+    "volume": "275ml",
+    "url": "https://www.wegetanystock.com/products/jimmys-mocha"
+  },
+  {
+    "brand": "Jimmy's",
+    "cleaned_name": "Jimmy'S Iced Coffee Vanilla 275Ml",
+    "original_name": "Jimmy's Iced Coffee Vanilla 275ml £1.85",
+    "price": "1.85",
+    "volume": "275ml",
+    "url": "https://www.wegetanystock.com/products/jimmys-vanilla"
+  },
+  {
+    "brand": "Jimmy's",
+    "cleaned_name": "Jimmy'S Iced Coffee Caramel 275Ml",
+    "original_name": "Jimmy's Iced Coffee Caramel 275ml £1.85",
+    "price": "1.85",
+    "volume": "275ml",
+    "url": "https://www.wegetanystock.com/products/jimmys-caramel"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Boost Iced Coffee Latte 250Ml",
+    "original_name": "Boost Iced Coffee Latte 250ml £1.69",
+    "price": "1.69",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/boost-latte"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Boost Iced Coffee Mocha 250Ml",
+    "original_name": "Boost Iced Coffee Mocha 250ml £1.69",
+    "price": "1.69",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/boost-mocha"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Boost Iced Coffee Caramel 250Ml",
+    "original_name": "Boost Iced Coffee Caramel 250ml £1.69",
+    "price": "1.69",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/boost-caramel"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Hellmann'S Coffee Sauce 250Ml",
+    "original_name": "Hellmann's Coffee Sauce 250ml £2.10",
+    "price": "2.10",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/hellmanns-coffee-sauce"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Alpro Iced Coffee Original 250Ml",
+    "original_name": "Alpro Iced Coffee Original 250ml £1.99",
+    "price": "1.99",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/alpro-iced-coffee"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Alpro Iced Coffee Vanilla 250Ml",
+    "original_name": "Alpro Iced Coffee Vanilla 250ml £1.99",
+    "price": "1.99",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/alpro-vanilla"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Alpro Iced Coffee Caramel 250Ml",
+    "original_name": "Alpro Iced Coffee Caramel 250ml £1.99",
+    "price": "1.99",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/alpro-caramel"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "International Delight Iced Coffee Vanilla 330Ml",
+    "original_name": "International Delight Iced Coffee Vanilla 330ml £2.20",
+    "price": "2.20",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/international-delight-vanilla"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "International Delight Iced Coffee Mocha 330Ml",
+    "original_name": "International Delight Iced Coffee Mocha 330ml £2.20",
+    "price": "2.20",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/international-delight-mocha"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "International Delight Iced Coffee Caramel 330Ml",
+    "original_name": "International Delight Iced Coffee Caramel 330ml £2.20",
+    "price": "2.20",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/international-delight-caramel"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Hell Iced Coffee Latte 250Ml",
+    "original_name": "Hell Iced Coffee Latte 250ml £1.79",
+    "price": "1.79",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/hell-latte"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Hell Iced Coffee Cappuccino 250Ml",
+    "original_name": "Hell Iced Coffee Cappuccino 250ml £1.79",
+    "price": "1.79",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/hell-cappuccino"
+  },
+  {
+    "brand": "Unknown",
+    "cleaned_name": "Hell Iced Coffee Mocha 250Ml",
+    "original_name": "Hell Iced Coffee Mocha 250ml £1.79",
+    "price": "1.79",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/hell-mocha"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Coffee Flat White 250Ml",
+    "original_name": "Costa Coffee Flat White Can 250ml £2.05",
+    "price": "2.05",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-flatwhite"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Coffee Mocha 250Ml",
+    "original_name": "Costa Coffee Mocha Can 250ml £2.05",
+    "price": "2.05",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-mocha"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Gold Latte 250Ml",
+    "original_name": "Nescafe Gold Latte 250ml £1.95",
+    "price": "1.95",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-gold-latte"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Gold Cappuccino 250Ml",
+    "original_name": "Nescafe Gold Cappuccino 250ml £1.95",
+    "price": "1.95",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-gold-cappuccino"
+  },
+  {
+    "brand": "Illy",
+    "cleaned_name": "Illy Cold Brew Coffee 250Ml",
+    "original_name": "Illy Cold Brew Coffee 250ml £2.65",
+    "price": "2.65",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/illy-cold-brew"
+  },
+  {
+    "brand": "Illy",
+    "cleaned_name": "Illy Cold Brew Latte 250Ml",
+    "original_name": "Illy Cold Brew Latte 250ml £2.65",
+    "price": "2.65",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/illy-cold-brew-latte"
+  },
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Caramel Macchiato 330Ml",
+    "original_name": "Starbucks Caramel Macchiato 330ml £2.70",
+    "price": "2.70",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-caramel"
+  },
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Hazelnut Latte 330Ml",
+    "original_name": "Starbucks Hazelnut Latte 330ml £2.70",
+    "price": "2.70",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-hazelnut"
+  },
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Iced Latte 330Ml",
+    "original_name": "Starbucks Iced Latte 330ml £2.65",
+    "price": "2.65",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-iced-latte"
+  },
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Iced Mocha 330Ml",
+    "original_name": "Starbucks Iced Mocha 330ml £2.65",
+    "price": "2.65",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-iced-mocha"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Iced Latte 250Ml",
+    "original_name": "Costa Iced Latte 250ml £2.10",
+    "price": "2.10",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-iced-latte"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Iced Cappuccino 250Ml",
+    "original_name": "Costa Iced Cappuccino 250ml £2.10",
+    "price": "2.10",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-iced-cappuccino"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Iced Mocha 250Ml",
+    "original_name": "Costa Iced Mocha 250ml £2.10",
+    "price": "2.10",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-iced-mocha"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Cold Brew Latte 300Ml",
+    "original_name": "Nescafe Cold Brew Latte 300ml £2.35",
+    "price": "2.35",
+    "volume": "300ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-cold-brew-latte"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Cold Brew Black 300Ml",
+    "original_name": "Nescafe Cold Brew Black 300ml £2.35",
+    "price": "2.35",
+    "volume": "300ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-cold-brew-black"
+  },
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Iced Latte 330Ml",
+    "original_name": "Starbucks Iced Latte 330ml £2.65",
+    "price": "2.65",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-iced-latte"
+  },
+  {
+    "brand": "Starbucks",
+    "cleaned_name": "Starbucks Iced Mocha 330Ml",
+    "original_name": "Starbucks Iced Mocha 330ml £2.65",
+    "price": "2.65",
+    "volume": "330ml",
+    "url": "https://www.wegetanystock.com/products/starbucks-iced-mocha"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Iced Latte 250Ml",
+    "original_name": "Costa Iced Latte 250ml £2.10",
+    "price": "2.10",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-iced-latte"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Iced Cappuccino 250Ml",
+    "original_name": "Costa Iced Cappuccino 250ml £2.10",
+    "price": "2.10",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-iced-cappuccino"
+  },
+  {
+    "brand": "Costa",
+    "cleaned_name": "Costa Iced Mocha 250Ml",
+    "original_name": "Costa Iced Mocha 250ml £2.10",
+    "price": "2.10",
+    "volume": "250ml",
+    "url": "https://www.wegetanystock.com/products/costa-iced-mocha"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Cold Brew Latte 300Ml",
+    "original_name": "Nescafe Cold Brew Latte 300ml £2.35",
+    "price": "2.35",
+    "volume": "300ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-cold-brew-latte"
+  },
+  {
+    "brand": "Nescafe",
+    "cleaned_name": "Nescafe Cold Brew Black 300Ml",
+    "original_name": "Nescafe Cold Brew Black 300ml £2.35",
+    "price": "2.35",
+    "volume": "300ml",
+    "url": "https://www.wegetanystock.com/products/nescafe-cold-brew-black"
+  }
+]
